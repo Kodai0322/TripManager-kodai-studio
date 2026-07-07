@@ -1,16 +1,16 @@
 # プライバシーポリシー（旅マネ）
 
-**最終更新日：2026-06-18**  
+**最終更新日：2026-07-07**  
 **アプリ名：** 旅マネ（以下「本アプリ」）  
 **提供者：** kodai-studio  
 
-本プライバシーポリシーは、本アプリにおけるユーザー情報の取り扱いについて定めるものです。
+本プライバシーポリシーは、本アプリにおけるユーザー情報の取得、利用、管理および第三者サービスの利用について定めるものです。
 
 ---
 
 # 1. 取得する情報
 
-本アプリは、以下の情報を取得または生成します。
+本アプリは、以下の情報を取得または生成する場合があります。
 
 ## (1) ユーザーが入力する情報
 
@@ -20,19 +20,44 @@
 - 旅費情報（支出、カテゴリ、金額、メモ等）
 - フレーズ帳（原文、訳文、カテゴリ、タグ、お気に入り等）
 - 共有機能に関する情報（共有設定、参加者に共有されるデータ）
+- お問い合わせ時にユーザーが入力する情報
 
 ## (2) 端末・利用に関する情報
 
-自動的に取得される場合があります。
+本アプリは、アプリの提供、改善、広告配信、広告効果測定、不正防止等のため、以下の情報を自動的に取得する場合があります。
 
-- 端末情報（OSバージョン、端末モデル等）
+- 端末情報（OSバージョン、端末モデル、言語設定等）
 - アプリの利用状況（画面遷移、操作ログ、クラッシュ情報等）
 - ネットワーク情報（IPアドレス等）
 - 広告識別子  
   - 例：IDFA、IDFV、広告SDK識別子
+- 広告表示、広告クリック、アフィリエイトリンクのクリック等に関する情報
 
-本アプリが広告識別子（IDFA）等をトラッキング目的で使用する場合、  
-Appleの **App Tracking Transparency** に基づきユーザーに許可を求めます。
+本アプリが広告識別子（IDFA）等をトラッキング目的で使用する場合、Appleの **App Tracking Transparency** に基づきユーザーに許可を求めます。
+
+## (3) 購入・サブスクリプションに関する情報
+
+本アプリが有料機能またはサブスクリプションを提供する場合、以下の情報を取得または参照する場合があります。
+
+- App Storeでの購入状態
+- サブスクリプションの有効状態、有効期限、更新状態
+- 無料トライアルの利用有無
+- 取引識別子、レシート情報その他Appleから提供される購入確認に必要な情報
+
+クレジットカード番号、銀行口座情報その他の決済手段に関する詳細情報は、Appleが管理し、本アプリ提供者は取得しません。
+
+## (4) 広告・アフィリエイトに関する情報
+
+本アプリでは、広告およびアフィリエイトリンクを表示する場合があります。
+
+ユーザーが広告またはアフィリエイトリンクをタップし、外部サイトまたは外部サービスへ遷移した場合、広告配信事業者、アフィリエイトサービス提供者または広告主により、以下の情報が取得または利用される場合があります。
+
+- 広告またはリンクの表示・クリックに関する情報
+- 遷移元、遷移先、クリック日時等の情報
+- IPアドレス、端末情報、ブラウザ情報、Cookieその他の識別子
+- 購入、予約、申込み等の成果計測に必要な情報
+
+当社は、ユーザーが本アプリに入力した旅行内容、支出情報、フレーズ帳の本文等を、アフィリエイト成果計測の目的でバリューコマースへ送信しません。
 
 ---
 
@@ -41,11 +66,15 @@ Appleの **App Tracking Transparency** に基づきユーザーに許可を求�
 取得した情報は以下の目的で利用します。
 
 1. 旅行計画機能の提供
-2. 旅行内容の共有・共同編集機能
-3. アプリ改善（不具合解析、UI/UX改善）
-4. お問い合わせ対応
-5. 広告配信・広告効果測定・不正防止
-6. 法令対応
+2. 旅行内容の共有・共同編集機能の提供
+3. 旅費管理、フレーズ帳その他本アプリ機能の提供
+4. 有料機能、サブスクリプション、購入状態の確認および復元
+5. アプリ改善（不具合解析、UI/UX改善、機能改善）
+6. お問い合わせ対応
+7. 広告配信、広告効果測定、不正防止
+8. アフィリエイトリンクの成果計測、報酬計算、不正防止
+9. 利用規約、プライバシーポリシーその他のルール違反への対応
+10. 法令対応
 
 ---
 
@@ -53,23 +82,46 @@ Appleの **App Tracking Transparency** に基づきユーザーに許可を求�
 
 本アプリでは旅行計画を家族・友人などの参加者と共有できます。
 
-共有が有効な場合、以下の情報が参加者に表示されます。
+共有が有効な場合、以下の情報が参加者に表示される場合があります。
 
 - 旅行情報
 - タイムライン
 - 分岐シナリオ
 - 支出情報
 - フレーズ帳
+- メモ、タグ、カテゴリ等の関連情報
 
-共有範囲（閲覧のみ / 編集可）はアプリ設定に従います。
+共有範囲（閲覧のみ / 編集可）はアプリ設定に従います。共有設定を行う際は、参加者に表示される情報を確認したうえで利用してください。
 
 ---
 
-# 4. 外部サービス（広告）
+# 4. 外部サービス
 
-本アプリは広告配信のため以下のサービスを使用する場合があります。
+本アプリは、アプリ提供、決済、同期、広告配信、広告効果測定、アフィリエイト成果計測等のため、以下の外部サービスを使用する場合があります。
 
-## Google AdMob (Google Mobile Ads)
+## (1) Apple App Store / StoreKit
+
+有料機能、サブスクリプション、無料トライアル、購入状態の確認および復元のため、Apple App StoreおよびStoreKitを使用します。
+
+Apple Privacy Policy  
+https://www.apple.com/legal/privacy/
+
+Apple Media Services Terms and Conditions  
+https://www.apple.com/legal/internet-services/itunes/
+
+Apple Standard EULA  
+https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+## (2) iCloud / CloudKit
+
+本アプリは旅行データの保存・同期・共有のため、iCloud / CloudKit等のクラウドサービスを利用する場合があります。保存方法はOSや外部サービスの仕様により変更される場合があります。
+
+Apple Privacy Policy  
+https://www.apple.com/legal/privacy/
+
+## (3) Google AdMob / Google Mobile Ads
+
+本アプリは広告配信のため、Google AdMob（Google Mobile Ads）を使用する場合があります。
 
 Google Privacy Policy  
 https://policies.google.com/privacy
@@ -80,73 +132,99 @@ https://policies.google.com/technologies/partner-sites
 Google Ads Technologies  
 https://policies.google.com/technologies/ads
 
+## (4) バリューコマース アフィリエイト
+
+本アプリは、旅行予約サービス、関連サービスその他の外部サービスへのリンクまたは広告として、バリューコマース アフィリエイトを使用する場合があります。
+
+ユーザーが本アプリ内のアフィリエイトリンクをタップして外部サイトへ遷移した場合、成果報酬の計測、広告効果測定、不正防止等のため、バリューコマース株式会社または広告主により、Cookieその他の識別子、IPアドレス、端末情報、ブラウザ情報、クリック情報、購入・予約等の成果情報が取得または利用される場合があります。
+
+バリューコマース 個人情報保護方針  
+https://www.valuecommerce.co.jp/privacy_policy/
+
+バリューコマース 行動履歴情報保護方針  
+https://www.valuecommerce.co.jp/privacy_policy/privacy_action/
+
+バリューコマース トラッキングに関する取り組み  
+https://www.valuecommerce.ne.jp/policy/tracking/
+
 ---
 
-# 5. 広告について
+# 5. 広告・アフィリエイトについて
 
-本アプリでは以下の広告が表示される場合があります。
+本アプリでは以下の広告またはアフィリエイトリンクが表示される場合があります。
 
 - コンテンツ連動広告
 - パーソナライズ広告
+- アフィリエイトリンク
 - 広告効果測定
+- 成果報酬の計測
 - 不正防止
 
 トラッキングに該当する広告配信を行う場合、ユーザーに許可を求めます。
 
-許可しない場合でも非パーソナライズ広告が表示される場合があります。
+ユーザーが許可しない場合でも、非パーソナライズ広告、コンテンツ連動広告、またはアフィリエイトリンクが表示される場合があります。
+
+Cookieその他の識別子の利用を制限した場合、広告表示、成果計測、外部サービスの一部機能が正常に動作しない場合があります。
 
 ---
 
 # 6. データ保存と同期
 
-本アプリは旅行データの共有のため、  
-クラウドサービス（例：iCloud / CloudKit）を利用する場合があります。
+本アプリは旅行データの保存、同期、共有のため、端末内ストレージおよびクラウドサービス（例：iCloud / CloudKit）を利用する場合があります。
 
-保存方法はOSや外部サービスの仕様により変更される場合があります。
+ユーザーが共有機能を利用する場合、共有対象の旅行データは参加者が閲覧または編集できる状態になる場合があります。
+
+保存方法、同期方法、バックアップ方法は、OS、端末設定、外部サービスの仕様により変更される場合があります。
 
 ---
 
 # 7. 第三者提供
 
-以下の場合を除きユーザー情報を第三者に提供しません。
+当社は、以下の場合を除き、ユーザー情報を第三者に提供しません。
 
-1. ユーザーの同意
-2. 共有機能による参加者への共有
-3. 広告サービスの利用
-4. 法令による場合
+1. ユーザーの同意がある場合
+2. 共有機能により、ユーザーが指定した参加者に情報を共有する場合
+3. アプリ提供、決済、同期、広告配信、広告効果測定、アフィリエイト成果計測、不正防止等に必要な範囲で外部サービスを利用する場合
+4. 法令に基づく場合
+5. 人の生命、身体または財産の保護のために必要であり、ユーザー本人の同意を得ることが困難な場合
 
 ---
 
 # 8. セキュリティ
 
-合理的な安全対策を講じています。  
-ただしインターネット通信の特性上、完全な安全は保証できません。
+当社は、ユーザー情報の漏えい、滅失、毀損、不正アクセス等を防止するため、合理的な安全管理措置を講じます。
+
+ただし、インターネット通信、クラウドサービス、外部サービスの性質上、完全な安全性を保証するものではありません。
 
 ---
 
 # 9. 保存期間
 
-ユーザー情報は利用目的に必要な範囲で保存されます。
+ユーザー情報は、利用目的の達成に必要な範囲で保存されます。
 
-ユーザーが削除したデータは合理的な期間内に削除されます。
+ユーザーが削除したデータは、OS、クラウドサービス、バックアップ、共有機能等の仕様により、反映までに一定期間を要する場合があります。
 
 ---
 
 # 10. ユーザーの権利
 
-ユーザーはデータ削除などを要求できます。
+ユーザーは、法令の範囲内で、自己の情報の確認、訂正、削除、利用停止等を求めることができます。
+
+お問い合わせは、本ポリシー末尾のフォームより行ってください。
 
 ---
 
 # 11. 未成年の利用
 
-未成年は保護者の同意を得て利用してください。
+未成年のユーザーは、保護者の同意を得たうえで本アプリを利用してください。
 
 ---
 
 # 12. ポリシーの変更
 
-必要に応じて本ポリシーは変更される場合があります。
+当社は、法令、サービス内容、外部サービスの仕様変更等に応じて、本ポリシーを変更する場合があります。
+
+重要な変更がある場合、アプリ内表示、Webサイト掲載その他適切な方法により通知します。
 
 ---
 
@@ -164,74 +242,128 @@ https://forms.gle/7SmqM2BbuhcK6kYB9
 
 # Privacy Policy (TabiMane)
 
-**Last Updated: 2026-02-28**  
+**Last Updated: 2026-07-07**  
 **App Name:** TabiMane  
 **Provider:** kodai-studio  
 
-This Privacy Policy describes how user information is collected, used, and handled when using the App.
+This Privacy Policy explains how user information is collected, used, managed, and shared when using the App.
 
 ---
 
 # 1. Information We Collect
 
-The App may collect the following information.
+The App may collect or generate the following information.
 
 ## (1) Information Provided by Users
 
 - Travel information (travel name, dates)
 - Travel plans (timeline, locations, notes, tags, categories)
-- Branch plan information (decision points, scenarios)
-- Travel expenses
-- Phrasebook data
-- Sharing settings
+- Branch plan information (decision points, options, scenarios)
+- Travel expenses (expenses, categories, amounts, notes)
+- Phrasebook data (original text, translations, categories, tags, favorites)
+- Information related to sharing features (sharing settings and data shared with participants)
+- Information submitted when contacting us
 
 ## (2) Device and Usage Information
 
-Information may be collected automatically.
+The App may automatically collect the following information for providing and improving the App, advertising, ad measurement, affiliate measurement, and fraud prevention.
 
-- Device information (OS version, model)
-- App usage information
+- Device information (OS version, device model, language settings)
+- App usage information (screen transitions, operation logs, crash information)
 - Network information (IP address)
-- Advertising identifiers (IDFA, IDFV)
+- Advertising identifiers  
+  - Examples: IDFA, IDFV, advertising SDK identifiers
+- Information related to ad impressions, ad clicks, and affiliate link clicks
 
-If IDFA or similar identifiers are used for tracking, the App will request permission via **Apple App Tracking Transparency**.
+If the App uses IDFA or similar identifiers for tracking purposes, the App will request permission via Apple’s **App Tracking Transparency** framework.
+
+## (3) Purchase and Subscription Information
+
+If the App offers paid features or subscriptions, the App may collect or refer to the following information.
+
+- Purchase status on the App Store
+- Subscription status, expiration date, and renewal status
+- Free trial eligibility or usage status
+- Transaction identifiers, receipt information, and other information provided by Apple for purchase validation
+
+Credit card numbers, bank account information, and other detailed payment method information are managed by Apple and are not collected by the App provider.
+
+## (4) Advertising and Affiliate Information
+
+The App may display advertisements and affiliate links.
+
+When users tap an advertisement or affiliate link and move to an external website or service, advertising providers, affiliate service providers, or advertisers may collect or use the following information.
+
+- Information related to ad or link impressions and clicks
+- Referrer, destination, click date and time
+- IP address, device information, browser information, cookies, and other identifiers
+- Information necessary to measure results such as purchases, reservations, or applications
+
+We do not send the travel contents, expense details, phrasebook text, or similar user-entered App data to ValueCommerce for affiliate measurement purposes.
 
 ---
 
 # 2. Purpose of Use
 
-Information is used for:
+Information is used for the following purposes.
 
-1. Travel planning features
-2. Sharing and collaborative editing
-3. App improvement
-4. Customer support
-5. Advertising and analytics
-6. Legal compliance
+1. Providing travel planning features
+2. Providing sharing and collaborative editing features
+3. Providing expense management, phrasebook, and other App features
+4. Verifying and restoring paid features, subscriptions, and purchase status
+5. Improving the App, including bug analysis, UI/UX improvement, and feature improvement
+6. Responding to inquiries
+7. Advertising, ad measurement, and fraud prevention
+8. Affiliate result measurement, commission calculation, and fraud prevention
+9. Responding to violations of terms, policies, or other rules
+10. Legal compliance
 
 ---
 
 # 3. Sharing Feature
 
-Users may share travel plans with invited participants.
+The App allows users to share travel plans with family members, friends, or other invited participants.
 
-Participants may access:
+When sharing is enabled, participants may be able to view the following information.
 
 - Travel information
 - Timeline
-- Branch plans
-- Expense estimates
-- Travel phrases
+- Branch scenarios
+- Expense information
+- Phrasebook
+- Related notes, tags, categories, and other information
 
-Permissions depend on app settings.
+The sharing scope, such as view-only or editable access, depends on the App settings. Please confirm what information will be visible before using sharing features.
 
 ---
 
 # 4. Third-Party Services
 
-The App may use third-party services for advertising.
+The App may use the following third-party services for app functionality, payments, synchronization, advertising, ad measurement, affiliate result measurement, and fraud prevention.
 
-## Google AdMob
+## (1) Apple App Store / StoreKit
+
+The App uses Apple App Store and StoreKit for paid features, subscriptions, free trials, purchase validation, and purchase restoration.
+
+Apple Privacy Policy  
+https://www.apple.com/legal/privacy/
+
+Apple Media Services Terms and Conditions  
+https://www.apple.com/legal/internet-services/itunes/
+
+Apple Standard EULA  
+https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+## (2) iCloud / CloudKit
+
+The App may use cloud services such as iCloud / CloudKit for saving, synchronizing, and sharing travel data. Storage methods may change depending on OS settings or external service specifications.
+
+Apple Privacy Policy  
+https://www.apple.com/legal/privacy/
+
+## (3) Google AdMob / Google Mobile Ads
+
+The App may use Google AdMob / Google Mobile Ads for advertising.
 
 Google Privacy Policy  
 https://policies.google.com/privacy
@@ -242,70 +374,99 @@ https://policies.google.com/technologies/partner-sites
 Google Ads Technologies  
 https://policies.google.com/technologies/ads
 
+## (4) ValueCommerce Affiliate
+
+The App may use ValueCommerce Affiliate for links or advertisements to travel booking services, related services, and other external services.
+
+When users tap an affiliate link in the App and move to an external website, ValueCommerce Co., Ltd. or advertisers may collect or use cookies and other identifiers, IP address, device information, browser information, click information, and result information such as purchases or reservations for affiliate result measurement, ad measurement, and fraud prevention.
+
+ValueCommerce Privacy Policy  
+https://www.valuecommerce.co.jp/privacy_policy/
+
+ValueCommerce Behavioral Information Protection Policy  
+https://www.valuecommerce.co.jp/privacy_policy/privacy_action/
+
+ValueCommerce Tracking Policy  
+https://www.valuecommerce.ne.jp/policy/tracking/
+
 ---
 
-# 5. Advertising
+# 5. Advertising and Affiliate Links
 
-The App may display:
+The App may display the following advertisements or affiliate links.
 
 - Contextual ads
 - Personalized ads
+- Affiliate links
 - Ad measurement
+- Affiliate result measurement
 - Fraud prevention
 
-Tracking permission will be requested when required.
+When tracking is required, the App will request permission from users.
+
+Even if users do not grant tracking permission, non-personalized ads, contextual ads, or affiliate links may still be displayed.
+
+If users restrict cookies or other identifiers, ad delivery, affiliate result measurement, or some external service features may not work properly.
 
 ---
 
-# 6. Data Storage
+# 6. Data Storage and Synchronization
 
-The App may use cloud services such as **iCloud / CloudKit** for synchronization.
+The App may use local device storage and cloud services such as iCloud / CloudKit to save, synchronize, and share travel data.
 
-Storage methods may change depending on OS or service specifications.
+When users use sharing features, the shared travel data may become viewable or editable by participants.
+
+Storage, synchronization, and backup methods may change depending on OS settings, device settings, or external service specifications.
 
 ---
 
 # 7. Third-Party Disclosure
 
-Information is not shared with third parties except when:
+We do not provide user information to third parties except in the following cases.
 
-1. User consent is obtained
-2. Sharing features require it
-3. Advertising services are used
-4. Required by law
+1. With user consent
+2. When information is shared with participants designated by the user through sharing features
+3. When using external services necessary for app functionality, payments, synchronization, advertising, ad measurement, affiliate result measurement, or fraud prevention
+4. When required by law
+5. When necessary to protect a person’s life, body, or property and it is difficult to obtain the user’s consent
 
 ---
 
 # 8. Security
 
-Reasonable security measures are implemented,  
-but complete security cannot be guaranteed.
+We implement reasonable security measures to prevent leakage, loss, damage, unauthorized access, and similar risks.
+
+However, due to the nature of internet communications, cloud services, and third-party services, complete security cannot be guaranteed.
 
 ---
 
 # 9. Data Retention
 
-Information is stored only as long as necessary.
+Information is retained only to the extent necessary for the purposes described in this Privacy Policy.
 
-Deleted data will be removed within a reasonable period.
+When users delete data, it may take a certain period for deletion to be reflected due to OS settings, cloud services, backups, or sharing features.
 
 ---
 
 # 10. User Rights
 
-Users may request deletion of their data.
+Users may request access, correction, deletion, suspension of use, or similar actions regarding their information within the scope permitted by law.
+
+Please contact us through the form below.
 
 ---
 
 # 11. Children's Privacy
 
-Minors must use the App with parental consent.
+Minors must use the App with parental or guardian consent.
 
 ---
 
 # 12. Policy Changes
 
-This policy may be updated when necessary.
+We may update this Privacy Policy due to changes in laws, App features, or third-party service specifications.
+
+For significant changes, we will notify users through in-app notices, website publication, or other appropriate methods.
 
 ---
 
@@ -316,42 +477,3 @@ For inquiries, please use the following form.
 https://forms.gle/RLThPzeBhxcQcbT29
 
 Provider: kodai-studio
-
-
-# 特定商取引法に基づく表記
-## 販売事業者
-kodai-studio  
-
-## 運営責任者
-鈴木 皓大
-
-## 所在地
-請求があった場合は遅滞なく開示いたします。
-
-## 電話番号
-請求があった場合は遅滞なく開示いたします。
-
-## メールアドレス
-support@kodai-studio.com
-
-## 販売価格
-各商品・プランの購入画面に表示される価格（税込）
-
-## 商品代金以外の必要料金
-インターネット接続に必要な通信料金等
-
-## 支払方法
-Apple App Storeによる決済
-
-## 支払時期
-購入手続き完了時に課金されます
-
-## 商品の提供時期
-決済完了後、直ちに利用可能となります
-
-## 返品・キャンセル
-商品の性質上、購入後の返品・返金はお受けできません。
-返金についてはApple Inc.の定める条件に従います。
-
-## 動作環境
-iOS最新版および当社が対応すると定めるバージョン

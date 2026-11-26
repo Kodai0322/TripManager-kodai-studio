@@ -1,6 +1,7 @@
 # プライバシーポリシー（旅マネ）
 
-**最終更新日：2026-07-07**  
+**最終更新日：2026-11-26**\
+**適用対象：** 旅マネ3.0以降（3.0の提供開始日から適用）\
 **アプリ名：** 旅マネ（以下「本アプリ」）  
 **提供者：** kodai-studio  
 
@@ -59,6 +60,11 @@
 
 当社は、ユーザーが本アプリに入力した旅行内容、支出情報、フレーズ帳の本文等を、アフィリエイト成果計測の目的でバリューコマースへ送信しません。
 
+## (5) アカウント・AI相談に関する情報
+
+- アカウントの認証・管理に使う識別子。Appleでサインインを選択した場合は、認証に必要な情報。
+- AI相談で入力したメッセージ、希望や条件、選択した写真・書類・リンク、取り込みのために貼り付けたテキスト。関連する旅行・予約・旅程、過去の会話、補足に使う入力途中の下書き、AIが返した回答。
+
 ---
 
 # 2. 利用目的
@@ -75,6 +81,7 @@
 8. アフィリエイトリンクの成果計測、報酬計算、不正防止
 9. 利用規約、プライバシーポリシーその他のルール違反への対応
 10. 法令対応
+11. AI相談への回答、旅程の提案、公開情報の検索、添付やリンクからの予定・予約候補の抽出、回答の再表示、AIクレジットの精算
 
 ---
 
@@ -93,11 +100,13 @@
 
 共有範囲（閲覧のみ / 編集可）はアプリ設定に従います。共有設定を行う際は、参加者に表示される情報を確認したうえで利用してください。
 
+アカウントを削除する場合の共有旅行の引き継ぎは、[第10節「ユーザーの権利」](#10-ユーザーの権利)をご確認ください。
+
 ---
 
 # 4. 外部サービス
 
-本アプリは、アプリ提供、決済、同期、広告配信、広告効果測定、アフィリエイト成果計測等のため、以下の外部サービスを使用する場合があります。
+本アプリは、アプリ提供、アカウント認証、決済、保存・同期・共有、AI相談、広告配信、広告効果測定、アフィリエイト成果計測等のため、以下の外部サービスを使用する場合があります。
 
 ## (1) Apple App Store / StoreKit
 
@@ -147,6 +156,44 @@ https://www.valuecommerce.co.jp/privacy_policy/privacy_action/
 バリューコマース トラッキングに関する取り組み  
 https://www.valuecommerce.ne.jp/policy/tracking/
 
+## (5) Supabase
+
+本アプリは、アカウント認証、旅行データの保存・同期・共有、添付の保管、AI相談の処理にSupabaseを利用します。
+
+[Supabaseのプライバシーポリシー](https://supabase.com/privacy)
+
+## (6) AI相談に使用するサービス
+
+AI相談では、外部サービスに送る情報をアプリ内で案内し、同意を得てから送信します。同意した後は、入力途中の補足を表示するため、送信ボタンを押す前の下書きも処理します。同意の案内で「キャンセル」を選ぶと、相談は送信せず、下書きは端末に残ります。氏名、連絡先、予約番号などは、送信前に相談文や添付から除いてください。
+
+### OpenAI
+
+相談文、添付や抽出した内容、関連する旅程・予約・会話・参考資料を、回答・提案や取り込み候補を作るために送ります。入力途中の補足にも下書きやその一部を送ります。非同期で回答を取得するため、依頼を識別する情報も送ります。
+
+OpenAI APIは、送信した情報をOpenAIのモデルの学習に利用しない設定で使用します。回答の生成や不正利用の監視などのために、情報が保存される場合があります。
+
+[OpenAI APIのデータ管理](https://developers.openai.com/api/docs/guides/your-data)
+
+### Exa
+
+検索語や公開記事URLを送り、相談に必要な公開情報を検索・取得します。
+
+Exaは標準プランを利用しています。Exaは、標準プランでは匿名化したデータをモデルの改善に利用すると説明しています。
+
+[Exaのプライバシーポリシー](https://exa.ai/privacy-policy) · [Exaのデータ利用に関する説明](https://trust.exa.ai/)
+
+### Bright Data
+
+利用者が取り込む公開SNS投稿のURLを送り、投稿の情報を取得します。取得した本文や対象画像は、取り込み候補を作るためにOpenAIへ送る場合があります。
+
+[Bright Dataのプライバシーポリシー](https://brightdata.com/privacy)
+
+### NEWT
+
+目的地、出発地、日程、人数や予算などの条件、または公開商品のIDを送り、ツアー候補と商品情報を取得します。NEWTのサイトで申し込む場合は、同サービスの条件が適用されます。
+
+[NEWT MCP](https://newt.net/mcp) · [NEWTのプライバシーポリシー](https://newt.net/privacy)
+
 ---
 
 # 5. 広告・アフィリエイトについて
@@ -170,7 +217,9 @@ Cookieその他の識別子の利用を制限した場合、広告表示、成�
 
 # 6. データ保存と同期
 
-本アプリは旅行データの保存、同期、共有のため、端末内ストレージおよびクラウドサービス（例：iCloud / CloudKit）を利用する場合があります。
+本アプリは旅行データの保存、同期、共有のため、端末内ストレージおよびクラウドサービス（Supabase、iCloud / CloudKit等）を利用する場合があります。
+
+AI相談の履歴や下書きは、相談を再開できるよう、利用端末でアカウントごとに管理します。サーバーで処理・保管する情報については、[第9節「保存期間」](#9-保存期間)をご確認ください。
 
 ユーザーが共有機能を利用する場合、共有対象の旅行データは参加者が閲覧または編集できる状態になる場合があります。
 
@@ -184,7 +233,7 @@ Cookieその他の識別子の利用を制限した場合、広告表示、成�
 
 1. ユーザーの同意がある場合
 2. 共有機能により、ユーザーが指定した参加者に情報を共有する場合
-3. アプリ提供、決済、同期、広告配信、広告効果測定、アフィリエイト成果計測、不正防止等に必要な範囲で外部サービスを利用する場合
+3. アプリ提供、アカウント認証、決済、保存・同期・共有、AI相談、広告配信、広告効果測定、アフィリエイト成果計測、不正防止等に必要な範囲で外部サービスを利用する場合
 4. 法令に基づく場合
 5. 人の生命、身体または財産の保護のために必要であり、ユーザー本人の同意を得ることが困難な場合
 
@@ -204,6 +253,10 @@ Cookieその他の識別子の利用を制限した場合、広告表示、成�
 
 ユーザーが削除したデータは、OS、クラウドサービス、バックアップ、共有機能等の仕様により、反映までに一定期間を要する場合があります。
 
+サーバーは、AI相談の回答を生成・復元し、AIクレジットを精算するために必要な情報を処理・保管します。外部サービスの保存期間は、利用する機能や契約・設定に応じて異なります。アカウントを削除しても、外部サービスのログやバックアップに直ちに反映されない場合があります。
+
+アカウント削除後に保持する受付記録と購入の照合用の記録については、[第10節「ユーザーの権利」](#10-ユーザーの権利)をご確認ください。
+
 ---
 
 # 10. ユーザーの権利
@@ -211,6 +264,18 @@ Cookieその他の識別子の利用を制限した場合、広告表示、成�
 ユーザーは、法令の範囲内で、自己の情報の確認、訂正、削除、利用停止等を求めることができます。
 
 お問い合わせは、本ポリシー末尾のフォームより行ってください。
+
+## アカウントの削除
+
+「設定」の「アカウントを削除」から申請できます。申請後は、同じ画面で「削除状況を確認」を押してください。削除が完了すると、その画面に「アカウントの削除が完了しました」と表示されます。
+
+処理が完了すると、アカウントにひもづく個人旅行・AI相談履歴・対象の添付を削除します。他の参加者が利用する共有旅行と予定は、必要に応じて残る参加者に引き継ぎます。
+
+完了確認に必要な受付記録と、購入の重複付与を防ぐために取引識別子などを変換した照合用の記録を保持します。
+
+アカウントを削除しても、Appleのサブスクリプションは自動で解約されません。Appleの設定から別途解約してください。
+
+[Appleの解約方法](https://support.apple.com/ja-jp/118428)
 
 ---
 
@@ -242,7 +307,8 @@ https://forms.gle/7SmqM2BbuhcK6kYB9
 
 # Privacy Policy (TabiMane)
 
-**Last Updated: 2026-07-07**  
+**Last Updated: 2026-11-26**\
+**Applies to:** TabiMane 3.0 and later, effective when version 3.0 becomes available.\
 **App Name:** TabiMane  
 **Provider:** kodai-studio  
 
@@ -301,6 +367,11 @@ When users tap an advertisement or affiliate link and move to an external websit
 
 We do not send the travel contents, expense details, phrasebook text, or similar user-entered App data to ValueCommerce for affiliate measurement purposes.
 
+## (5) Account and AI Consultation Information
+
+- Account identifiers and authentication information, including information needed to authenticate with Sign in with Apple if you choose that option.
+- For AI consultations, the messages and preferences you enter, photos, documents and links you select, text you paste for import, relevant trip, booking and itinerary details, earlier messages, drafts used for inline suggestions, and AI-generated answers.
+
 ---
 
 # 2. Purpose of Use
@@ -317,6 +388,7 @@ Information is used for the following purposes.
 8. Affiliate result measurement, commission calculation, and fraud prevention
 9. Responding to violations of terms, policies, or other rules
 10. Legal compliance
+11. Responding to AI consultations, proposing itineraries, searching public information, extracting event or booking candidates from attachments or links, restoring answers, and settling AI credit usage
 
 ---
 
@@ -335,11 +407,13 @@ When sharing is enabled, participants may be able to view the following informat
 
 The sharing scope, such as view-only or editable access, depends on the App settings. Please confirm what information will be visible before using sharing features.
 
+For the transfer of shared trips when an account is deleted, see [Section 10, User Rights](#10-user-rights).
+
 ---
 
 # 4. Third-Party Services
 
-The App may use the following third-party services for app functionality, payments, synchronization, advertising, ad measurement, affiliate result measurement, and fraud prevention.
+The App may use the following third-party services for app functionality, account authentication, payments, storage, synchronization, sharing, AI consultations, advertising, ad measurement, affiliate result measurement, and fraud prevention.
 
 ## (1) Apple App Store / StoreKit
 
@@ -389,6 +463,44 @@ https://www.valuecommerce.co.jp/privacy_policy/privacy_action/
 ValueCommerce Tracking Policy  
 https://www.valuecommerce.ne.jp/policy/tracking/
 
+## (5) Supabase
+
+We use Supabase for account authentication, storing and syncing trip data, trip sharing, storing attachments, and processing AI consultations.
+
+[Supabase Privacy Policy](https://supabase.com/privacy)
+
+## (6) Services Used for AI Consultations
+
+The App explains what is shared with external services and asks for your consent before making these submissions. After you consent, the App also processes draft text for inline suggestions before you press Send. Cancelling the consent prompt keeps your draft on the device and cancels that submission. Remove names, contact details, booking references and similar information before you send messages or attachments.
+
+### OpenAI
+
+We send messages, attachments or extracted contents, and relevant itinerary, booking, conversation and reference information to generate answers, suggestions and import candidates. We also send drafts or excerpts for inline suggestions, and request identifiers to retrieve asynchronous answers.
+
+We use the OpenAI API with settings that prevent submitted information from being used to train OpenAI’s models. Information may still be retained to generate responses or monitor for abuse.
+
+[OpenAI API data controls](https://developers.openai.com/api/docs/guides/your-data)
+
+### Exa
+
+We send search terms or public article URLs to search for and retrieve public information related to a consultation.
+
+We use Exa’s standard plan. Exa states that it uses anonymized data to improve its models under its standard plans.
+
+[Exa Privacy Policy](https://exa.ai/privacy-policy) · [Exa’s explanation of data use](https://trust.exa.ai/)
+
+### Bright Data
+
+We send public social post URLs selected for import to retrieve post information. Retrieved text and selected images may be sent to OpenAI to prepare import candidates.
+
+[Bright Data Privacy Policy](https://brightdata.com/privacy)
+
+### NEWT
+
+We send trip criteria such as destinations, departure locations, dates, party size or budget, or public product IDs to retrieve tour options and product details. NEWT’s terms apply when you book on its website.
+
+[NEWT MCP](https://newt.net/mcp) · [NEWT Privacy Policy](https://newt.net/webview/en-US/privacy)
+
 ---
 
 # 5. Advertising and Affiliate Links
@@ -412,7 +524,9 @@ If users restrict cookies or other identifiers, ad delivery, affiliate result me
 
 # 6. Data Storage and Synchronization
 
-The App may use local device storage and cloud services such as iCloud / CloudKit to save, synchronize, and share travel data.
+The App may use local device storage and cloud services such as Supabase and iCloud / CloudKit to save, synchronize, and share travel data.
+
+Consultation history and drafts are managed by account on the device so you can resume a consultation. For information processed and retained by the servers, see [Section 9, Data Retention](#9-data-retention).
 
 When users use sharing features, the shared travel data may become viewable or editable by participants.
 
@@ -426,7 +540,7 @@ We do not provide user information to third parties except in the following case
 
 1. With user consent
 2. When information is shared with participants designated by the user through sharing features
-3. When using external services necessary for app functionality, payments, synchronization, advertising, ad measurement, affiliate result measurement, or fraud prevention
+3. When using external services necessary for app functionality, account authentication, payments, storage, synchronization, sharing, AI consultations, advertising, ad measurement, affiliate result measurement, or fraud prevention
 4. When required by law
 5. When necessary to protect a person’s life, body, or property and it is difficult to obtain the user’s consent
 
@@ -446,6 +560,10 @@ Information is retained only to the extent necessary for the purposes described 
 
 When users delete data, it may take a certain period for deletion to be reflected due to OS settings, cloud services, backups, or sharing features.
 
+The servers process and retain information needed to generate and recover AI consultation answers and settle AI credit usage. Retention by external services depends on the features, agreements and settings in use. Changes may take time to reach external service logs or backups after account deletion.
+
+For the request receipt record and purchase-matching records retained after account deletion, see [Section 10, User Rights](#10-user-rights).
+
 ---
 
 # 10. User Rights
@@ -453,6 +571,18 @@ When users delete data, it may take a certain period for deletion to be reflecte
 Users may request access, correction, deletion, suspension of use, or similar actions regarding their information within the scope permitted by law.
 
 Please contact us through the form below.
+
+## Account Deletion
+
+To request account deletion, open Settings and select Delete Account. After you submit a request, select Check Deletion Status on the same screen. When deletion is complete, the screen displays the message “Account deletion complete”.
+
+When the request is completed, the App deletes account-linked personal trips, consultation history and associated attachments. Shared trips and plans used by other participants may be transferred to a remaining participant.
+
+We retain the request receipt record needed to confirm completion and matching records, such as transformed transaction identifiers, used to prevent duplicate purchase credits.
+
+Deleting your account does not automatically cancel an Apple subscription. Cancel Apple subscriptions separately in your Apple settings.
+
+[Apple’s cancellation instructions](https://support.apple.com/en-us/118428)
 
 ---
 

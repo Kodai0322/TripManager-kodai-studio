@@ -1,6 +1,6 @@
 # プライバシーポリシー（旅マネ）
 
-**最終更新日：2026-11-26**\
+**最終更新日：2026-12-03**\
 **適用対象：** 旅マネ3.0以降（3.0の提供開始日から適用）\
 **アプリ名：** 旅マネ（以下「本アプリ」）  
 **提供者：** kodai-studio  
@@ -170,13 +170,15 @@ AI相談では、外部サービスに送る情報をアプリ内で案内し、
 
 相談文、添付や抽出した内容、関連する旅程・予約・会話・参考資料を、回答・提案や取り込み候補を作るために送ります。入力途中の補足にも下書きやその一部を送ります。非同期で回答を取得するため、依頼を識別する情報も送ります。
 
+通常のAI相談で公開情報を調べる際は、OpenAIのWeb Searchを利用します。OpenAIは相談文、会話、旅程のうち調査に必要な情報をもとに検索します。施設名、所在地、公開の問い合わせ番号などが外部の検索先に送られる場合があります。検索できるリクエストには、本アプリが個別の項目として保持する認証情報や予約番号を含めません。相談文や過去の会話に書いた情報は検索語に使われる場合があります。
+
 OpenAI APIは、送信した情報をOpenAIのモデルの学習に利用しない設定で使用します。回答の生成や不正利用の監視などのために、情報が保存される場合があります。
 
-[OpenAI APIのデータ管理](https://developers.openai.com/api/docs/guides/your-data)
+[OpenAI APIのデータ管理とWeb Search](https://developers.openai.com/api/docs/guides/your-data#web-search)
 
 ### Exa
 
-検索語や公開記事URLを送り、相談に必要な公開情報を検索・取得します。
+公開記事を取得する際は公開URLを送ります。予約施設、NEWTの商品、一部の旅程提案、旅行マネージャー（旅行PM）の確認で公開情報を調べる際は、対象を表す検索語を送る場合があります。
 
 Exaは標準プランを利用しています。Exaは、標準プランでは匿名化したデータをモデルの改善に利用すると説明しています。
 
@@ -307,7 +309,7 @@ https://forms.gle/7SmqM2BbuhcK6kYB9
 
 # Privacy Policy (TabiMane)
 
-**Last Updated: 2026-11-26**\
+**Last Updated: 2026-12-03**\
 **Applies to:** TabiMane 3.0 and later, effective when version 3.0 becomes available.\
 **App Name:** TabiMane  
 **Provider:** kodai-studio  
@@ -477,13 +479,15 @@ The App explains what is shared with external services and asks for your consent
 
 We send messages, attachments or extracted contents, and relevant itinerary, booking, conversation and reference information to generate answers, suggestions and import candidates. We also send drafts or excerpts for inline suggestions, and request identifiers to retrieve asynchronous answers.
 
+We use OpenAI Web Search when a regular AI consultation needs public information. OpenAI may search using the relevant parts of your message, conversation and itinerary. Details needed for the search, such as a venue name, address or public phone number, may be sent to external search providers. Search-enabled requests exclude credentials and booking references that the App holds in separate fields. Information written in messages or past conversations may be used in search queries.
+
 We use the OpenAI API with settings that prevent submitted information from being used to train OpenAI’s models. Information may still be retained to generate responses or monitor for abuse.
 
-[OpenAI API data controls](https://developers.openai.com/api/docs/guides/your-data)
+[OpenAI API data controls and Web Search](https://developers.openai.com/api/docs/guides/your-data#web-search)
 
 ### Exa
 
-We send search terms or public article URLs to search for and retrieve public information related to a consultation.
+We send public article URLs to retrieve those articles. We may send search terms identifying the subject when looking up public information about a booked property, a NEWT product, certain itinerary suggestions, or a Trip Manager check.
 
 We use Exa’s standard plan. Exa states that it uses anonymized data to improve its models under its standard plans.
 
